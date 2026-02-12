@@ -1,0 +1,3 @@
+o Cenários;
+o Personagens secundários;
+o Transportes; 
