@@ -1,0 +1,3 @@
+o Inimigos;
+o Coletáveis;
+o Power-ups
