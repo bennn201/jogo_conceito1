@@ -1,2 +1,5 @@
 1. Trama Principal
 2. Personagens
+3. Storyboard
+4. design de Som
+level design
